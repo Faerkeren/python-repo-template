@@ -1,2 +1,0 @@
-[console_scripts]
-python-repo-template = samplepkg.__main__:main
