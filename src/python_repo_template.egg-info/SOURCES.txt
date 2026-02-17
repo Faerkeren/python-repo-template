@@ -1,0 +1,12 @@
+LICENSE
+README.md
+pyproject.toml
+src/python_repo_template.egg-info/PKG-INFO
+src/python_repo_template.egg-info/SOURCES.txt
+src/python_repo_template.egg-info/dependency_links.txt
+src/python_repo_template.egg-info/entry_points.txt
+src/python_repo_template.egg-info/requires.txt
+src/python_repo_template.egg-info/top_level.txt
+src/samplepkg/__init__.py
+src/samplepkg/__main__.py
+tests/test_smoke.py
