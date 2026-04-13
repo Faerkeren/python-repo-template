@@ -31,7 +31,7 @@ Changelog = "https://github.com/Faerkeren/python-repo-template/blob/main/CHANGEL
 
 [project.optional-dependencies]
 dev = [
-    "pytest>=8",
+    "pytest>=9.0.3",
 ]
 
 [tool.setuptools]
